@@ -1,0 +1,9 @@
+<h1>Student List</h1>
+
+<ul>
+    {% for s in students %}
+        <li>{{ s.name }} - {{ s.email }}</li>
+    {% empty %}
+        <li>No students available.</li>
+    {% endfor %}
+</ul>
